@@ -1,0 +1,1 @@
+Created an EC2 instace and connected it via SSH 
