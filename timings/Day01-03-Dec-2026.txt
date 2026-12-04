@@ -1,3 +1,5 @@
 Created an EC2 instace and connected it via SSH 
 
 Created a new branch to make chagnes in code
+
+Corrected the main branch issue
